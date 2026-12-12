@@ -1,22 +1,12 @@
 # Neural Avatar Pipeline
 
-Neural Avatar Pipeline is a local Windows workspace for generating synchronized
-speech, facial animation, and full-body character motion. The default pipeline
-uses PocketTTS for the voice, LAM Audio2Expression for ARKit facial motion, and
-both ARDY runtimes for body motion. A unified timeline can play the generated
-tracks together and export the result as an MP4.
+I built a local Windows app that combines generated speech, facial expressions, and full-body motion on one VRM avatar. You can direct the avatar live or edit the tracks on a timeline and export an MP4.
 
-## Project introduction
+**Example result:** The avatar introduces the project in this video. I generated it through Live Full Flow with the included storyboard and local control API.
 
-[![Watch the Neural Avatar Pipeline introduction](introduction-video/introduction-poster.jpg)](introduction-video/neural-avatar-pipeline-introduction.mp4)
+[![Watch the avatar-generated project introduction](introduction-video/introduction-poster.jpg)](introduction-video/neural-avatar-pipeline-introduction.mp4)
 
-Select the image to watch the avatar-generated project introduction. The video
-was produced by Live Full Flow using the local control API and the included
-reproducible storyboard.
-
-The application is designed to run offline once its local runtimes, models, and
-avatar have been supplied. Those large or separately licensed payloads are not
-included in the Git repository.
+**Why it matters:** Voice, face, and body can come from different models and still be directed as one performance. Each track stays editable. The pipeline can run offline once the local runtimes, models, and avatar are in place; those payloads aren’t bundled in the source checkout.
 
 ## Default pipeline
 
