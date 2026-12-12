@@ -78,6 +78,13 @@ additional ARDY configurations, and machine-readable results.
 
 ## Quick start
 
+**Choose your starting point.** A populated Windows bundle already contains the
+runtimes and model assets; verify that folder with [`verify.bat`](verify.bat)
+before launching. A Git clone is source-only: `launch.bat` checks for the bundled
+Node.js executable and will exit if it is missing. From a fresh clone, follow
+[Git source checkout](#git-source-checkout) and the [portable dependency
+contract](DEPENDENCIES.md) first.
+
 ### Portable local bundle
 
 1. Put an appropriately licensed VRM at `vnyan/Zome.vrm`, or update the local
@@ -143,7 +150,11 @@ and small assets. It intentionally excludes model weights, Python and Node
 installations, virtual environments, CUDA libraries, generated output, and VRM
 avatars. To run a source checkout, populate the ignored runtime/model locations
 with legally obtained copies of the upstream dependencies described in
-[`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+[`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md). Use the directory layout in
+[`DEPENDENCIES.md`](DEPENDENCIES.md). After supplying the base runtimes and
+source, [`setup-environments.ps1`](setup-environments.ps1) can rebuild the
+Python environment layout. Run [`verify.bat`](verify.bat), or
+`verify.bat --deep` to check model-file hashes, before launching.
 
 The current launcher expects a Windows 10/11 x64 system with a compatible
 NVIDIA GPU and display driver. The complete portable build carries its own
